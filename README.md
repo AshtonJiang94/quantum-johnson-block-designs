@@ -68,3 +68,17 @@ has been completed yet.
 ## License
 
 Paper: CC BY 4.0. Code: MIT.
+
+
+## Lean 4 formalization
+
+The core structural results of this paper — Theorems 3, 4, 7, 9, Proposition 5, Lemmas 1, 2, 8, and the §5 affine two-point family — have been formalized and machine-checked in Lean 4 (toolchain `leanprover/lean4:v4.20.0`, Mathlib `v4.20.0`). Theorem 6 and the §8 stability results (Proposition 10, Theorem 11) are not part of the formalization.
+
+The Lean project lives in the `lean/` directory (also archived on Zenodo, concept DOI 10.5281/zenodo.24442936, in the latest version of the record). To check it:
+
+    cd lean
+    lake exe cache get
+    lake build
+    lake env lean QuantumJohnson/SanityChecks.lean
+
+`lean/VERIFICATION_REPORT.md` maps each theorem to its Lean statement and reports the axiom audit: every result depends only on `propext`, `Classical.choice`, `Quot.sound` (no `sorry`, no custom axioms).
