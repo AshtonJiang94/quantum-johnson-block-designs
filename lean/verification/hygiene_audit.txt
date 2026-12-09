@@ -1,0 +1,36 @@
+=== Toolchain ===
+leanprover/lean4:v4.20.0
+Lean (version 4.20.0, x86_64-unknown-linux-gnu, commit 77cfc4d1a4f6, Release)
+
+=== Forbidden Token Audit (sorry|admit|axiom|native_decide) ===
+(0 matches)
+
+=== Source Line Counts ===
+    10 QuantumJohnson.lean
+   351 QuantumJohnson/AffineTwoPoint.lean
+   637 QuantumJohnson/CyclicPartitions.lean
+   820 QuantumJohnson/Defs.lean
+  1389 QuantumJohnson/Isotypic.lean
+   478 QuantumJohnson/MatrixPurity.lean
+   993 QuantumJohnson/MultiOrbit.lean
+   289 QuantumJohnson/SanityChecks.lean
+   650 QuantumJohnson/StandardComplement.lean
+  1236 QuantumJohnson/SubfieldLines.lean
+  1166 QuantumJohnson/TraceBound.lean
+  8019 total
+
+=== SHA256 Checksums ===
+b1a88ff98b9eb4f96aaf762f9d1ef0e692c9e52a80c51bbb58f3686a6f01571f  lean-toolchain
+d2dfb81f56a0d2d9af2ea39724b16a5fa9823f5376371a8923a41f6887b00893  lakefile.lean
+7c6be35167f4783b07ce59468561d4bda4df2511352ba8b396ad4fb1f89c4ed6  lake-manifest.json
+7fbe076ec3f96d05c52bd8aeaa0b527e37ea1e1d1c6fe5bc4c6f4b11244d63e0  QuantumJohnson.lean
+353b8aada64ce5d530d0702575392b3a546bffc1373297ba2f0f9b621f54cf87  QuantumJohnson/AffineTwoPoint.lean
+b0dff2d8f05a56d331b7952aebd45e4ba9eaaa82c6a7c85b1fa726a17844c687  QuantumJohnson/CyclicPartitions.lean
+b17ab3331ee5a731bb38e2dc14a7ee6ae5cde05c84b2f7ff1c5a04c22cc6616d  QuantumJohnson/Defs.lean
+fd8675b33908a6180dc0669af0a5bebba0383ea61cc8c5dad289d5e8ceaefc77  QuantumJohnson/Isotypic.lean
+31a6b9245b6dc08a8fac2da81e39db87a5cb419e700fc93d54558af75cde74fa  QuantumJohnson/MatrixPurity.lean
+e668afe608091f4148bad8ec3fee4d36ea12011a2f8b2d90c6b11cefdd847c8c  QuantumJohnson/MultiOrbit.lean
+a6431ab4c815f1226abc8199016fcbf2950eb514812ff159a789eab1058da527  QuantumJohnson/SanityChecks.lean
+dd61a106a2140afbc213740784a05f05f11feba4e422a1a890709390657e8ee4  QuantumJohnson/StandardComplement.lean
+e9b88e4c57c23593435ac7909c7bd7128aa79739d412f63cef6085c37facd64e  QuantumJohnson/SubfieldLines.lean
+86db597a1ebedd22589711c0e790c033580990c30f7453d7b4b0761696406b1f  QuantumJohnson/TraceBound.lean
